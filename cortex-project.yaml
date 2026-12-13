@@ -1,0 +1,7 @@
+version: 1
+artifacts:
+  - path: AUTORISK_SUPPLIER_RISK_ASSISTANT.agent.yaml
+    type: cortex_agent
+    targets:
+      default:
+        object: AUTO_MFG_DW.PUBLIC.AUTORISK_SUPPLIER_RISK_ASSISTANT
